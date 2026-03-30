@@ -1,0 +1,9 @@
+1. Query for create Database;
+
+2. Query for Drop Database;
+
+3. Query for Use that Database;
+
+4. Query for Alter Database;
+
+5. 

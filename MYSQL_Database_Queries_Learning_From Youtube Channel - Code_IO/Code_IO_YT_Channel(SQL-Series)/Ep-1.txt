@@ -1,0 +1,125 @@
+In this video im going to learn 
+
+What is MYSQL, How they used, how to write queries and how to build live DB connection in this first episode im going to see about what is DB 
+
+what is SQL :
+Structured Query Language
+
+Why we use SQL :
+we are using this for performing CRUD Operations 
+
+C - Create,
+R - Read,
+U - Update and 
+D - Delete
+
+In this SQL we are using DB - Database 
+
+Database - database is used to store our data and values with fields  --- Know that thing is storing our data
+
+we can do this CRUD Operations in Database 
+
+we can perform this Database and CRUD Operations is known as DBMS 
+
+DBMS - Database Management System
+
+DB - have two type - Relational Database and Non-Relational Database
+
+
+What is Relational Database :-
+
+we can store our data in Table Format so its called as Relational Database;
+--> why we called Relational means - they have some relations between two tables in that series of an that two tables we can use to communicate like Keywords of - (Key)
+--> What is Keys - Primary Key and Foreign Keys
+
+
+
+What is Non-Relational Database :-
+
+We can store our data in JSON format is known as Non-Relational Database -- Like JSON and Graph;
+Ex:- MongoDb, Firebase, No SQL - Not Only SQL
+
+
+
+
+
+In this Episode im going to see about MYSQL 
+How to install MYSQL Workbench :-
+Links to install MYSQL Workbench - https://dev.mysql.com/downloads/installer/ -> Next click -> 
+Windows (x86, 32-bit), MSI Installer
+
+
+                                                 
+                                                  MY Database Name :- (MALBargash_KSA)
+
+How to create Database commands :-
+-----------------------------------------
+
+Ex :- create database "Your Database name -> what u need to set"
+
+Soln :- create database MALBargash_KSA;
+
+
+
+commands for Drop the Database :-
+--------------------------------------
+
+Ex :- Drop database "Your Current Database name -> what u set;
+
+Soln :- Drop database MALBargash_KSA;
+
+
+commands to use Particular and want to use Database :-
+-----------------------------------------------------------
+
+Ex :- use MALBargash_KSA;
+
+
+-----> we are created the Database and we are now use that Particular Database <--------
+
+------> (In this MYSQL Syntax can't have a Case Sensitive) <--------------
+
+
+what is the uses of Alter keyword in Database and why its used :-
+-------------------------------------------------------------------------
+
+so i need to read only the database and no one can't create or drop my database and for that Query is :-
+------------------------------------------------------------------------------------------------------------------
+
+alter database read only = 1; --> if we use this commands means no One can't delete my database -- because i set it as a Read only mode = 1 -- so no one can write in database 
+
+
+commands for creating Tables :-
+---------------------------------
+
+Ex :- create table "Table Name" (
+    inside this paranthesis want we want datatype we can set it;
+)
+
+
+--------------------------- Table Name :- MALBargash_KSA-------------------------------------------------------------
+
+Soln :- create table Employees (
+    id int,
+    EmpName varchar(250),
+    EmpEmailId varchar(260),
+    EmpMobileNo varchar(11),
+    EmpJoinDate date,
+    EmpAge int,
+    EmpDateofBirth date,
+    EmpSalary decimal(5,2)
+);
+
+
+
+Commands for remove Particular Column in Tables :-
+-----------------------------------------------------------------
+
+Use Alter Comands to drop which column u need to remove in that table series
+
+Ex :- alter table Table_Name
+      drop column EmpAge;
+
+
+
+Soln :-
